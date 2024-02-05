@@ -5,8 +5,7 @@ Prompimix is an innovative software application developed using JavaScript, CSS,
 It's store it data on your browser **Localstorage**, all your need is a modern browser.
 
 It's designed to streamline the process of creating text-to-image prompts. This intuitive web-based tool empowers users to effortlessly generate captivating visual prompts for a variety of applications.
-
-![main workspaces](/blob/main/img/screen-2.jpg)
+![main workspaces](../blob/main/img/screen-2.jpg)
 
 ## What is text-to-image prompt?
 
