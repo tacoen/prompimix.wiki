@@ -6,7 +6,7 @@ It's store it data on your browser **Localstorage**, all your need is a modern b
 
 It's designed to streamline the process of creating text-to-image prompts. This intuitive web-based tool empowers users to effortlessly generate captivating visual prompts for a variety of applications.
 
-![main workspaces](../img/screen-2.jpg)
+![main workspaces](https://github.com/tacoen/prompimix/blob/2300f1777839b99eb33c73fcde09ec803905623c/img/screen-2.jpg)
 
 ## What is text-to-image prompt?
 
