@@ -11,7 +11,7 @@ It's designed to streamline the process of creating text-to-image prompts. This 
 A sort of line of text that we use to create image from a text, like:
 
 ```
-photorealistic sfw, 2010s scientist, fantasy art, close-up:1.5, skinny sad|frown geek sophie hughes, 
+photorealistic, 2010s scientist, fantasy art, close-up:1.5, skinny sad|frown geek sophie hughes, 
 dusty windswept|golden hour, smoky atmosphere {background:urban street, with rusty huge giant-robot 
 at  horizont}, geometrical rule of three composition, crystal-clear
 ```
@@ -19,6 +19,6 @@ at  horizont}, geometrical rule of three composition, crystal-clear
 or
 
 ```
-photorealistic sfw, singularity, close-up:1.5, layla wright, colorful vibrant particle|hyperrealism painting, 
+3d render, pixar art style, close-up:1.5, layla wright, colorful vibrant particle|hyperrealism painting, 
 {background:lisbon night market, among people}, side lighting, image clarity, dramatic emotional tone
 ```
