@@ -16,3 +16,9 @@ dusty windswept|golden hour, smoky atmosphere {background:urban street, with rus
 at  horizont}, geometrical rule of three composition, crystal-clear
 ```
 
+or
+
+```
+photorealistic sfw, singularity, close-up:1.5, layla wright, colorful vibrant particle|hyperrealism painting, 
+{background:lisbon night market, among people}, side lighting, image clarity, dramatic emotional tone
+```
