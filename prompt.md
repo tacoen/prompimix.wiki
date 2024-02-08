@@ -18,3 +18,5 @@ or/then
 list of [subject] that suit visual imagery concepts that correspond 
 to the text-based concepts, combine the result with [sub-subject]
 ```
+
+It's not perfect, but if you are lazzy, I create https://poe.com/prompimix-assistant
