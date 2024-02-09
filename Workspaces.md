@@ -49,7 +49,9 @@ Sultry
 Hot
 fine ,cool, noted
 ```
-Will become trimmed: `cool,fine,hot,noted,sultry,stunning`, ASC sorted and unique
+
+* Entries Will become trimmed, ASC sorted and unique: `cool,fine,hot,noted,sultry,stunning`
+* newlines(`\n`) will treated as coma
 
 
 
