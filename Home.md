@@ -4,8 +4,6 @@ It's store it data on your browser **Localstorage**, all your need is a modern b
 
 It's designed to streamline the process of creating text-to-image prompts. This intuitive web-based tool empowers users to effortlessly generate captivating visual prompts for a variety of applications.
 
-# Easy Navigation
-
 | Button | Description |
 | --- | --- |
 | ![10 122 2 10_prompimix_web_ (1)](https://github.com/tacoen/prompimix/assets/118434/62c600dc-dbf5-482f-ab1a-742c21b5650c)| **[[workspace]]**: Whether you're a seasoned writer or just starting your creative journey, the Prompimix "Workspaces" interface offers an intuitive and efficient solution for constructing captivating prompts. Unlock your imagination, explore various subjects, and effortlessly weave words together to create compelling narratives, engaging dialogues, or captivating descriptions. With Prompimix "Workspaces," the possibilities for prompt creation are endless, making it an invaluable companion for any writing endeavor. |
