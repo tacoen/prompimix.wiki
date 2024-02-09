@@ -63,5 +63,5 @@ See: [Tips to create promp item list](prompt)
 
 # Prefix,suffix
 
-Prefix (before your words) and Suffix(after your words) will be added everything you use the prompt.
-Yes, you can even put a static prompt on it like 'anime art by' (prefix) then ` in dynamic angle' (suffix)
+* Prefix (before your words) and Suffix(after your words) will be added everything you use the prompt.
+* Yes, you can even put a static prompt on it like 'anime art by' (prefix) then ` in dynamic angle' (suffix)
