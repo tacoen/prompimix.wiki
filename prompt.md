@@ -1,4 +1,4 @@
-# text to image prompts
+# Text to Image prompts
 
 Text-to-image prompts, also known as text-based concepts into visual imagery, refer to a technique or process of generating visual images based on textual descriptions or prompts. It involves using artificial intelligence (AI) models capable of understanding and interpreting text and then generating corresponding images that represent the given textual input.
 
