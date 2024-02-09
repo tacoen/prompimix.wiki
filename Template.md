@@ -20,7 +20,7 @@
 * The template textarea will reflect the "stack column" in numbered orders, and you can re-arrage it, and they will reflected back to textarea
 * Drag prompt from "stock column" to "stack column" to use it.
 * Drag prompt from "stack column" to "stock column" to unuse it. 
-* **Warn:** Static word will be deleted on next load
+* **Warn:** Static word will be deleted on next load, if leave on "stock column" (not used)
 
 
 
