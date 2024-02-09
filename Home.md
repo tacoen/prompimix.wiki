@@ -35,13 +35,15 @@ or
 
 | Command | Description |
 | --- | --- |
-| ![10 122 2 10_prompimix_web_ (7)](https://github.com/tacoen/prompimix/assets/118434/b03580c0-e811-40b5-9853-e15599ad5ac4)| What |
-| ![10 122 2 10_prompimix_web_ (6)](https://github.com/tacoen/prompimix/assets/118434/c1c49c84-aabe-4c0f-b553-5878306a703c)| What |
-| ![10 122 2 10_prompimix_web_ (5)](https://github.com/tacoen/prompimix/assets/118434/b2f1df03-699e-4366-a3cd-bf8df31722a6)| What |
-| ![10 122 2 10_prompimix_web_ (4)](https://github.com/tacoen/prompimix/assets/118434/39b0b950-66fd-4eaa-b16c-869afda762f2)| What |
-| ![10 122 2 10_prompimix_web_ (3)](https://github.com/tacoen/prompimix/assets/118434/162d1061-4f04-4c4b-b193-790052d021b2)| What |
-| ![10 122 2 10_prompimix_web_ (2)](https://github.com/tacoen/prompimix/assets/118434/1bc96a1c-414a-4862-b263-5b2f2c10a957)| What |
-| ![10 122 2 10_prompimix_web_ (1)](https://github.com/tacoen/prompimix/assets/118434/62c600dc-dbf5-482f-ab1a-742c21b5650c)| What |
+| ![10 122 2 10_prompimix_web_ (1)](https://github.com/tacoen/prompimix/assets/118434/62c600dc-dbf5-482f-ab1a-742c21b5650c)| [[workspace]] |
+| ![10 122 2 10_prompimix_web_ (2)](https://github.com/tacoen/prompimix/assets/118434/1bc96a1c-414a-4862-b263-5b2f2c10a957)| [[template]] |
+| ![10 122 2 10_prompimix_web_ (3)](https://github.com/tacoen/prompimix/assets/118434/162d1061-4f04-4c4b-b193-790052d021b2)| [[clip]] |
+| ![10 122 2 10_prompimix_web_ (4)](https://github.com/tacoen/prompimix/assets/118434/39b0b950-66fd-4eaa-b16c-869afda762f2)| [[json]] |
+| ![10 122 2 10_prompimix_web_ (5)](https://github.com/tacoen/prompimix/assets/118434/b2f1df03-699e-4366-a3cd-bf8df31722a6)| Dark of Light Theme |
+| ![10 122 2 10_prompimix_web_ (7)](https://github.com/tacoen/prompimix/assets/118434/b03580c0-e811-40b5-9853-e15599ad5ac4)| [[Home]] |
+| ![10 122 2 10_prompimix_web_ (6)](https://github.com/tacoen/prompimix/assets/118434/c1c49c84-aabe-4c0f-b553-5878306a703c)| Help, that lead you here |
+
+
 
 
 
