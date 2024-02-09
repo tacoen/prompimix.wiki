@@ -29,6 +29,8 @@ The Prompimix "Workspaces" interface is a powerful tool designed to enhance your
 
 ![10 122 2 10_prompimix_web_ (11)](https://github.com/tacoen/prompimix/assets/118434/01f89595-1bbd-4e13-900d-979e1cb600b7)
 
+Use this filter to search/sort and find any related prompts. (e.g. "photo" will highlighted "**photo**realistic", "editorial **photo**graphy", and anything that has the word photo on it) 
+
 ![10 122 2 10_prompimix_web_ (21)](https://github.com/tacoen/prompimix/assets/118434/3b42d4be-9c92-452c-bc2b-80fb5253835d)
 
 
