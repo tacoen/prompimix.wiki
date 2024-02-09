@@ -1,7 +1,8 @@
-the json page
+# JSON file
 
 ![10 122 2 10_prompimix_web_ (25)](https://github.com/tacoen/prompimix/assets/118434/bdd7a199-6854-4baa-bc34-348e0aa37e00)
 
-1707403802534-leads.json
-1707403483517-spaces.json
-1707403481737-prompts.json
+* prompimix is a browser application, it's store all the data in browser localstorage, 
+* Same url, different browser will have a different localstorage, it not a flawless is a features.
+* click the desire button to download the data, all data will be named like `1707403802534-leads.json`, `1707403483517-spaces.json`, `1707403481737-prompts.json`.
+* To use/upload the data to another location, remove the timestamp `1707403802534-` from `1707403802534-leads.json` and make it as `leads.json` then upload it to `data/`
