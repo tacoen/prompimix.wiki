@@ -14,7 +14,9 @@ A sort of line of text that we use to create image from a text, like:
 
 ```
 photorealistic, 2010s scientist, fantasy art, close-up:1.5, skinny sad|frown geek sophie hughes, 
-dusty windswept|golden hour, smoky atmosphere {background:urban street, with rusty huge giant-robot 
+dusty windswept|golden h
+
+our, smoky atmosphere {background:urban street, with rusty huge giant-robot 
 at  horizont}, geometrical rule of three composition, crystal-clear
 ```
 
@@ -27,4 +29,4 @@ or
 
 ## Interface
 
-![screen-2](https://github.com/tacoen/prompimix/assets/118434/afdb70f6-2cc4-4350-b1ee-50c175a14f61)
+![10 122 2 10_prompimix_web_](https://github.com/tacoen/prompimix/assets/118434/3e3e7e9c-d5bf-43e6-8d94-13d79ef470fa)
