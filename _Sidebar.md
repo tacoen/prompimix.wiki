@@ -1,1 +1,1 @@
-1. [Workspaces](Prompt Workspaces)
+[Prompt Workspaces](Workspaces)
