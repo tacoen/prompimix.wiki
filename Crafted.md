@@ -6,4 +6,4 @@ A Collection of prompt you treasure, keep. The store is limited on how much your
 * While is named "archive" please note that all of it will be lost if you localstorage is delete
 * Remember prompimix is browser application, we don't store any of your information. It's only html,css,and javascript code, no server side
 
-To backup your works, please read :(Database)[json]
+To backup your works, please read: (Database)[json]
