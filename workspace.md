@@ -11,12 +11,14 @@ The Prompimix "Workspaces" interface is a powerful tool designed to enhance your
 
 ![10 122 2 10_prompimix_web_ (8)](https://github.com/tacoen/prompimix/assets/118434/57ffd53b-3afe-4986-9081-8645cf147339)
 
-![10 122 2 10_prompimix_web_ (17)](https://github.com/tacoen/prompimix/assets/118434/7facf809-a0f1-487b-94d9-37a26e50eed2)
-![10 122 2 10_prompimix_web_ (16)](https://github.com/tacoen/prompimix/assets/118434/fc4cc26f-adb7-4b5e-80d1-382fba7954ba)
-![10 122 2 10_prompimix_web_ (15)](https://github.com/tacoen/prompimix/assets/118434/b0e61023-408a-4a18-ac78-86e74948cd93)
-![10 122 2 10_prompimix_web_ (14)](https://github.com/tacoen/prompimix/assets/118434/b163e3d0-a723-4cb7-b3b1-d55292f0bae2)
-![10 122 2 10_prompimix_web_ (13)](https://github.com/tacoen/prompimix/assets/118434/ef1b3e86-296b-4cb4-8ba4-b39a373e2f95)
-![10 122 2 10_prompimix_web_ (12)](https://github.com/tacoen/prompimix/assets/118434/aee93b53-a3ea-40df-b03c-5a9b3c4f55cd)
+| Button | Description |
+| --- | --- |
+| ![10 122 2 10_prompimix_web_ (17)](https://github.com/tacoen/prompimix/assets/118434/7facf809-a0f1-487b-94d9-37a26e50eed2) | what |
+| ![10 122 2 10_prompimix_web_ (16)](https://github.com/tacoen/prompimix/assets/118434/fc4cc26f-adb7-4b5e-80d1-382fba7954ba) | what |
+| ![10 122 2 10_prompimix_web_ (15)](https://github.com/tacoen/prompimix/assets/118434/b0e61023-408a-4a18-ac78-86e74948cd93) | what |
+| ![10 122 2 10_prompimix_web_ (14)](https://github.com/tacoen/prompimix/assets/118434/b163e3d0-a723-4cb7-b3b1-d55292f0bae2) | what |
+| ![10 122 2 10_prompimix_web_ (13)](https://github.com/tacoen/prompimix/assets/118434/ef1b3e86-296b-4cb4-8ba4-b39a373e2f95) | what |
+| ![10 122 2 10_prompimix_web_ (12)](https://github.com/tacoen/prompimix/assets/118434/aee93b53-a3ea-40df-b03c-5a9b3c4f55cd) | what |
 
 # Textarea
 
