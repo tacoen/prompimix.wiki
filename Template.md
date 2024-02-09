@@ -17,7 +17,7 @@
 # Stack Column
 ![10 122 2 10_prompimix_web_ (24)](https://github.com/tacoen/prompimix/assets/118434/3f0186d0-6241-45f5-a9e8-1b6466e2b8b8)
 
-* The template will reflect the "stack column" in numbered orders, and you can re-arrage it, and they will reflected back
+* The template textarea will reflect the "stack column" in numbered orders, and you can re-arrage it, and they will reflected back to textarea
 * Drag prompt from "stock column" to "stack column" to use it.
 * Drag prompt from "stack column" to "stock column" to unuse it. 
 * **Warn:** Static word will be deleted on next load
