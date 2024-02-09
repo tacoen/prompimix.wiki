@@ -39,7 +39,17 @@ Use this filter to search/sort and find any related prompts. (e.g. "photo" will 
 ![10 122 2 10_prompimix_web_ (10)](https://github.com/tacoen/prompimix/assets/118434/bb9b3dfe-c736-4548-b49e-d471ef7d0863)
 
 ![10 122 2 10_prompimix_web_ (18)](https://github.com/tacoen/prompimix/assets/118434/4a268e34-68d2-4ff6-8459-ec6f34f4e327)
-Prompt collections in csv format, without quotes
+Prompt collections in csv format, without quotes.
+
+Entry like:
+* Stunning
+* Hot
+* Sultry
+* Hot
+
+Will become: `hot,sultry,stunning`, ASC sorted and unique
+
+
 
 # Edit
 
