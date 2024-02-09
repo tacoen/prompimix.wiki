@@ -1,12 +1,10 @@
-# Prompimix
-
 Prompimix is an innovative software application developed using JavaScript, CSS, and HTML. Yes, no serverside scripting like PHP, Python, etc, no database software need to install.
 
 It's store it data on your browser **Localstorage**, all your need is a modern browser.
 
 It's designed to streamline the process of creating text-to-image prompts. This intuitive web-based tool empowers users to effortlessly generate captivating visual prompts for a variety of applications.
 
-## Streamlining Prompt Construction
+# Streamlining Prompt Construction
 
 ![10 122 2 10_prompimix_web_](https://github.com/tacoen/prompimix/assets/118434/3e3e7e9c-d5bf-43e6-8d94-13d79ef470fa)
 
@@ -15,7 +13,7 @@ The Prompimix "Workspaces" interface is a powerful tool designed to enhance your
 2. Thoughtful Table of Contents (TOC): Situated on the left side, the TOC acts as your prompt subject guide. It presents a comprehensive list of topics, ensuring you never run out of inspiration. Simply browse through the TOC to discover an array of captivating themes that will breathe life into your prompts.
 3. Dynamic Word List: On the right side of the interface, you'll find a dynamic list of words. Unlike traditional static word banks, this interactive feature enables you to click on individual words, instantly incorporating them into your prompt. This way, you can effortlessly diversify your vocabulary and tailor your prompts to evoke the desired emotions and responses.
 
-## Easy Navigation
+# Easy Navigation
 
 | Button | Description |
 | --- | --- |
