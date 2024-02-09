@@ -47,9 +47,9 @@ Stunning
 Hot
 Sultry
 Hot
-fine,cool,noted
+fine ,cool, noted
 ```
-Will become: `cool,fine,hot,noted,sultry,stunning`, ASC sorted and unique
+Will become trimmed: `cool,fine,hot,noted,sultry,stunning`, ASC sorted and unique
 
 
 
