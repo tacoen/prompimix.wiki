@@ -53,8 +53,15 @@ fine ,cool, noted
 * Entries Will become trimmed, ASC sorted and unique: `cool,fine,hot,noted,sultry,stunning`
 * newlines(`\n`) will treated as coma
 
-
-
 # Edit
 
 ![10 122 2 10_prompimix_web_ (19)](https://github.com/tacoen/prompimix/assets/118434/6eff5f5f-fc2c-40b4-8ecd-9a3dc9a25f7c)
+
+You can edit is as textfile, convert "," to newlines(`\n`)  will be so helpful (planned)
+
+See: [Tips to create promp item list](prompt)
+
+# Prefix,suffix
+
+Prefix (before your words) and Suffix(after your words) will be added everything you use the prompt.
+Yes, you can even put a static prompt on it like 'anime art by' (prefix) then ` in dynamic angle' (suffix)
