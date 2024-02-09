@@ -7,6 +7,9 @@ The Prompimix "Workspaces" interface is a powerful tool designed to enhance your
 2. Thoughtful Table of Contents (TOC): Situated on the left side, the TOC acts as your prompt subject guide. It presents a comprehensive list of topics, ensuring you never run out of inspiration. Simply browse through the TOC to discover an array of captivating themes that will breathe life into your prompts.
 3. Dynamic Word List: On the right side of the interface, you'll find a dynamic list of words. Unlike traditional static word banks, this interactive feature enables you to click on individual words, instantly incorporating them into your prompt. This way, you can effortlessly diversify your vocabulary and tailor your prompts to evoke the desired emotions and responses.
 
+# Toolbar
+
+![10 122 2 10_prompimix_web_ (8)](https://github.com/tacoen/prompimix/assets/118434/57ffd53b-3afe-4986-9081-8645cf147339)
 
 ![10 122 2 10_prompimix_web_ (17)](https://github.com/tacoen/prompimix/assets/118434/7facf809-a0f1-487b-94d9-37a26e50eed2)
 ![10 122 2 10_prompimix_web_ (16)](https://github.com/tacoen/prompimix/assets/118434/fc4cc26f-adb7-4b5e-80d1-382fba7954ba)
@@ -14,7 +17,15 @@ The Prompimix "Workspaces" interface is a powerful tool designed to enhance your
 ![10 122 2 10_prompimix_web_ (14)](https://github.com/tacoen/prompimix/assets/118434/b163e3d0-a723-4cb7-b3b1-d55292f0bae2)
 ![10 122 2 10_prompimix_web_ (13)](https://github.com/tacoen/prompimix/assets/118434/ef1b3e86-296b-4cb4-8ba4-b39a373e2f95)
 ![10 122 2 10_prompimix_web_ (12)](https://github.com/tacoen/prompimix/assets/118434/aee93b53-a3ea-40df-b03c-5a9b3c4f55cd)
+
+# Search
+
 ![10 122 2 10_prompimix_web_ (11)](https://github.com/tacoen/prompimix/assets/118434/01f89595-1bbd-4e13-900d-979e1cb600b7)
+
+# New Prompts
+
 ![10 122 2 10_prompimix_web_ (10)](https://github.com/tacoen/prompimix/assets/118434/bb9b3dfe-c736-4548-b49e-d471ef7d0863)
+
+# Textarea
+
 ![10 122 2 10_prompimix_web_ (9)](https://github.com/tacoen/prompimix/assets/118434/0f5ed4fc-a5a8-47e1-bfb0-af7c22d42086)
-![10 122 2 10_prompimix_web_ (8)](https://github.com/tacoen/prompimix/assets/118434/57ffd53b-3afe-4986-9081-8645cf147339)
