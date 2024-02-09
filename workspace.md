@@ -26,6 +26,12 @@ The Prompimix "Workspaces" interface is a powerful tool designed to enhance your
 
 ![10 122 2 10_prompimix_web_ (10)](https://github.com/tacoen/prompimix/assets/118434/bb9b3dfe-c736-4548-b49e-d471ef7d0863)
 
+![10 122 2 10_prompimix_web_ (18)](https://github.com/tacoen/prompimix/assets/118434/4a268e34-68d2-4ff6-8459-ec6f34f4e327)
+
 # Textarea
 
 ![10 122 2 10_prompimix_web_ (9)](https://github.com/tacoen/prompimix/assets/118434/0f5ed4fc-a5a8-47e1-bfb0-af7c22d42086)
+
+# Edit
+
+![10 122 2 10_prompimix_web_ (19)](https://github.com/tacoen/prompimix/assets/118434/6eff5f5f-fc2c-40b4-8ecd-9a3dc9a25f7c)
