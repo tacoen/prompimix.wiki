@@ -42,12 +42,14 @@ Use this filter to search/sort and find any related prompts. (e.g. "photo" will 
 Prompt collections in csv format, without quotes.
 
 Entry like:
-* Stunning
-* Hot
-* Sultry
-* Hot
-
-Will become: `hot,sultry,stunning`, ASC sorted and unique
+```
+Stunning
+Hot
+Sultry
+Hot
+fine,cool,noted
+```
+Will become: `cool,fine,hot,noted,sultry,stunning`, ASC sorted and unique
 
 
 
