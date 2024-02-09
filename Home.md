@@ -15,12 +15,12 @@ The Prompimix "Workspaces" interface is a powerful tool designed to enhance your
 2. Thoughtful Table of Contents (TOC): Situated on the left side, the TOC acts as your prompt subject guide. It presents a comprehensive list of topics, ensuring you never run out of inspiration. Simply browse through the TOC to discover an array of captivating themes that will breathe life into your prompts.
 3. Dynamic Word List: On the right side of the interface, you'll find a dynamic list of words. Unlike traditional static word banks, this interactive feature enables you to click on individual words, instantly incorporating them into your prompt. This way, you can effortlessly diversify your vocabulary and tailor your prompts to evoke the desired emotions and responses.
 
-### Easy Navigation
+## Easy Navigation
 
 | Button | Description |
 | --- | --- |
 | ![10 122 2 10_prompimix_web_ (1)](https://github.com/tacoen/prompimix/assets/118434/62c600dc-dbf5-482f-ab1a-742c21b5650c)| **[[workspace]]**: Whether you're a seasoned writer or just starting your creative journey, the Prompimix "Workspaces" interface offers an intuitive and efficient solution for constructing captivating prompts. Unlock your imagination, explore various subjects, and effortlessly weave words together to create compelling narratives, engaging dialogues, or captivating descriptions. With Prompimix "Workspaces," the possibilities for prompt creation are endless, making it an invaluable companion for any writing endeavor. |
-| ![10 122 2 10_prompimix_web_ (2)](https://github.com/tacoen/prompimix/assets/118434/1bc96a1c-414a-4862-b263-5b2f2c10a957)| [[template]] |
+| ![10 122 2 10_prompimix_web_ (2)](https://github.com/tacoen/prompimix/assets/118434/1bc96a1c-414a-4862-b263-5b2f2c10a957)| **[[template]]**: nterface leads you to a dedicated template creation section. This allows inpatient wanderers to effortlessly generate structured prompts tailored to their specific needs. The templates serve as a guiding framework, offering a supportive structure that encourages self-reflection and exploration. |
 | ![10 122 2 10_prompimix_web_ (3)](https://github.com/tacoen/prompimix/assets/118434/162d1061-4f04-4c4b-b193-790052d021b2)| [[clip]] |
 | ![10 122 2 10_prompimix_web_ (4)](https://github.com/tacoen/prompimix/assets/118434/39b0b950-66fd-4eaa-b16c-869afda762f2)| [[json]] |
 | ![10 122 2 10_prompimix_web_ (5)](https://github.com/tacoen/prompimix/assets/118434/b2f1df03-699e-4366-a3cd-bf8df31722a6)| Dark of Light Theme |
