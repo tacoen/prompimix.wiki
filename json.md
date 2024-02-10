@@ -9,7 +9,7 @@
 
 # json-var.js
 
-* To use prompimix in local file (without `http:` or `https:` protocol), where json file could not be fetch, use this. just upload it to `data/` overwriting the old one, javascript will load this file when he detect you are on `files:`
+* To use prompimix in local file (without `http:` or `https:` protocol), where json file could not be fetch, use this. Just upload it to `data/` overwriting the old one, javascript will load this file when he detect you are on `files:`
 
 # Reset Button
 
