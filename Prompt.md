@@ -32,3 +32,11 @@ to the text-based concepts, combine the result with [sub-subject]
 ```
 
 It's not perfect, but if you are lazzy, I create https://poe.com/prompimix-assistant
+
+
+# Learn it
+
+* https://www.youtube.com/watch?v=9H0oOexrupY
+* https://www.youtube.com/watch?v=UK8DZybg5Gs
+* https://www.youtube.com/watch?v=UK8DZybg5Gs
+
