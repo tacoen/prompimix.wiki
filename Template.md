@@ -27,6 +27,7 @@
 
 ![tacoen github io_prompimix_web_](https://github.com/tacoen/prompimix/assets/118434/55db4335-679a-4de4-9b13-875671628243)
 
-Update: Since version m6.2, you can use stack column to make JSON file of the selected item, the file will be downloaded and can be merge to other workspaces.
+Update: Since version m6.2, you can use stack column to make JSON file of the selected item, the file will be downloaded and can be [merge to other workspaces](json).
+
 
  
