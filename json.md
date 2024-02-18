@@ -11,13 +11,14 @@
 
 * To use prompimix in local file (without `http:` or `https:` protocol), where json file could not be fetch, use this. Just upload it to `data/` overwriting the old one, javascript will load this file when he detect you are on `files:`
 
-# Reset Button
 
-* there is 2 reset button, one to reset your localstorage to your JSON file, and one to nulled your localstorage to minimal data
-* use with caution.
 
 # Import JSON File
 ![tacoen github io_prompimix_web_ (1)](https://github.com/tacoen/prompimix/assets/118434/7ef13bfc-6fd8-4839-8165-2fa575e5fa23)
 
 **Update**: Since m.62, You can import a JSON file, Your prompts database will be merge into your Localstorage (Workspaces)
 
+# Reset Button
+
+* there is 2 reset button, one to reset your localstorage to your JSON file, and one to nulled your localstorage to minimal data
+* use with caution.
