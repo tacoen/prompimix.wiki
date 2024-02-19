@@ -1,0 +1,18 @@
+
+## Mixing and Combine
+
+### Template
+```
+[close up:1.5; latina girl], hair type, hair type, hair color, [++hair], facial features, facial features
+```
+
+### Prompt
+```
+close up:1.5, latina girl, ombre|windswept, berry hair, big teeth|glossy lips
+```
+
+1. You can combine 2 prompts by edit the template text, while we fixing the drag-drop. In example above, `hair type`, and `facial features`, Mixer character: "|"
+2. Use "++" to remove the near by "coma", it cant be use on prefix and suffix also
+3. use "[]" square parrenthess to mark a static words, in example above [close up:1.5; latina girl]
+4. use ";" to write comma every where
+5. Text to images likely will process your prompt like Array where "," (coma) is their separator. Yup, [JSON](wikipedia.org/wiki/JSON)
