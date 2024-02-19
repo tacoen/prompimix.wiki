@@ -11,6 +11,7 @@
 close up:1.5, latina girl, ombre|windswept, berry hair, big teeth|glossy lips
 ```
 
+### Tips
 1. You can combine 2 prompts by edit the template text, while we fixing the drag-drop. In example above, `hair type`, and `facial features`, Mixer character: "|"
 2. Use "++" to remove the near by "coma", it cant be use on prefix and suffix also
 3. use "[]" square parrenthess to mark a static words, in example above [close up:1.5; latina girl]
