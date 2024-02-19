@@ -40,3 +40,7 @@ It's not perfect, but if you are lazzy, I create https://poe.com/prompimix-assis
 * https://www.youtube.com/watch?v=UK8DZybg5Gs
 * https://www.youtube.com/watch?v=UK8DZybg5Gs
 
+# Explore and Limitation
+
+1. Let's put this in short explanation, if you use "toothbrush moustache" and you she male/female with chaplin/hitler look, then you know IT already know that information and draws. 
+2. While they refuse to make stereotype, they think in stereotype.
