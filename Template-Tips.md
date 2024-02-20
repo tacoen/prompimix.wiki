@@ -22,7 +22,8 @@ close up:1.5, latina girl, ombre|windswept, berry hair, big teeth|glossy lips
 
 ### Template
 ```
-[medium shot:1.5; japan girl], facial features, facial features, facial features, [++ and ++], hair type, hair type, hair color, [with ++], body features
+[medium shot:1.5; japan girl], facial features, facial features, facial features, [++ and ++],
+hair type, hair type, hair color, [with ++], body features
 ```
 
 | prompt | generated | notes |
