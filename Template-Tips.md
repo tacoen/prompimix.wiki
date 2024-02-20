@@ -17,3 +17,15 @@ close up:1.5, latina girl, ombre|windswept, berry hair, big teeth|glossy lips
 3. use "[]" square parrenthess to mark a static words, in example above [close up:1.5; latina girl]
 4. use ";" to write comma every where
 5. Text to images likely will process your prompt like Array where "," (coma) is their separator. Yup, [JSON](wikipedia.org/wiki/JSON)
+
+# More Example
+
+### Template
+```
+[medium shot:1.5; japan girl], facial features, facial features, facial features, [++ and ++], hair type, hair type, hair color, [with ++], body features
+```
+
+### prompt
+```
+medium shot:1.5, japan girl, watery eyes|mischievous-smile|mischievous-eyes and ringlets|loose-waves, amethyst hair, with hairy armpit features
+```
