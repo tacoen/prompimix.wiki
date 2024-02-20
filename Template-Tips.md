@@ -30,7 +30,7 @@ close up:1.5, latina girl, ombre|windswept, berry hair, big teeth|glossy lips
 medium shot:1.5, japan girl, watery eyes|mischievous-smile|mischievous-eyes and ringlets|loose-waves, amethyst hair, with hairy armpit features
 ```
 
-+ --- + --- + --- +
++---+--- +---+
 | prompt | generated | notes |
-+ --- + --- + --- +
++---+---+---+
 | [medium shot:1.5; japan girl] | medium shot:1.5, japan girl | static word, ";" turn to "," |
