@@ -25,11 +25,6 @@ close up:1.5, latina girl, ombre|windswept, berry hair, big teeth|glossy lips
 [medium shot:1.5; japan girl], facial features, facial features, facial features, [++ and ++], hair type, hair type, hair color, [with ++], body features
 ```
 
-### prompt
-```
-medium shot:1.5, japan girl, watery eyes|mischievous-smile|mischievous-eyes and ringlets|loose-waves, amethyst hair, with hairy armpit features
-```
-
 | prompt | generated | notes |
 | --- | --- | --- |
 | [medium shot:1.5; japan girl] | medium shot:1.5, japan girl | static word, ";" turn to "," |
@@ -39,3 +34,17 @@ medium shot:1.5, japan girl, watery eyes|mischievous-smile|mischievous-eyes and 
 | hair color | amethyst hair | |
 | [with ++] | with | static word, "++]" remove next coma |
 | body features | with hairy armpit features | |
+
+### prompt
+```
+medium shot:1.5, japan girl, watery eyes|mischievous-smile|mischievous-eyes and ringlets|loose-waves, amethyst hair, with hairy armpit features
+```
+
+The way AI will process your "text to image prompt":
+
+* medium shot:1.5, 
+* japan girl, 
+* watery eyes|mischievous-smile|mischievous-eyes and ringlets|loose-waves, 
+* amethyst hair, 
+* with hairy armpit features
+
