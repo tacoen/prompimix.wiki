@@ -33,3 +33,9 @@ medium shot:1.5, japan girl, watery eyes|mischievous-smile|mischievous-eyes and 
 | prompt | generated | notes |
 | --- | --- | --- |
 | [medium shot:1.5; japan girl] | medium shot:1.5, japan girl | static word, ";" turn to "," |
+| facial features, facial features, facial features |  watery eyes|mischievous-smile|mischievous-eyes | With Mixer character |
+| [++ and ++] | and | "[++" remove previous coma, "++]" remove next coma |
+| hair type, hair type | ringlets|loose-waves | With Mixer character |
+| hair color | amethyst hair | |
+| [with ++] | with | static word, "++]" remove next coma |
+| body features | with hairy armpit features | |
